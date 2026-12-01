@@ -92,7 +92,7 @@
 			"streamUrl": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
 			"currentProgram": "",
 			"nextProgram": "",
-			"description": "",
+			"description": "A CNN Brasil é um canal brasileiro de notícias focado em jornalismo, inaugurado em 15 de março de 2020 por meio de licenciamento de marca com a rede norte-americana CNN.",
 			"headers": {},
 			"isProtected": false,
 			"isYoutube": false,
@@ -132,7 +132,7 @@
 			"streamUrl": "https://d2-0211.cdnvipcanais.xyz/bandnews/index.m3u8",
 			"currentProgram": "",
 			"nextProgram": "",
-			"description": "",
+			"description": "BandNews é a marca de jornalismo contínuo (all news) do Grupo Bandeirantes de Comunicação, dividida entre um canal de televisão por assinatura e uma rede de emissoras de rádio.",
 			"headers": {
 				"Referer": "https://vipcanais.net/",
 				"Origin": "https://vipcanais.net",
@@ -179,7 +179,7 @@
 			"streamUrl": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8",
 			"currentProgram": "",
 			"nextProgram": "",
-			"description": "",
+			"description": "Comedy Central é uma marca de entretenimento focada em comédia, criada originalmente nos Estados Unidos em 1º de abril de 1991 e voltada ao público adulto. O canal reúne séries de TV, animações, especiais de stand-up",
 			"headers": {
 				"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36"
 			},
@@ -198,7 +198,7 @@
 			"streamUrl": "https://d2-0211.cdnvipcanais.xyz/globonews/index.m3u8",
 			"currentProgram": "",
 			"nextProgram": "",
-			"description": "",
+			"description": "A GloboNews é um canal de televisão por assinatura brasileiro de jornalismo 24 horas, pertencente ao Grupo Globo (Canais Globo). Inaugurado em 15 de outubro de 1996, foi o primeiro canal do gênero no Brasil e completou 30 anos em 2026.",
 			"headers": {
 				"Referer": "https://vipcanais.net/",
 				"Origin": "https://vipcanais.net",
@@ -442,10 +442,10 @@
 			"name": "HGTV",
 			"category": "Variedades",
 			"logoUrl": "https://api.reidoscanais.ooo/img/hgtv.png",
-			"streamUrl": "hhttps://streaming.onnethn.com/HGTV/index.m3u8",
+			"streamUrl": "https://streaming.onnethn.com/HGTV/index.m3u8",
 			"currentProgram": "",
 			"nextProgram": "",
-			"description": "",
+			"description": "HGTV - (Home & Garden Television) é um canal de televisão por assinatura norte-americano, pertencente ao grupo Warner Bros. Discovery, focado exclusivamente em reformas, decoração, paisagismo e mercado imobiliário.",
 			"headers": {},
 			"isProtected": false,
 			"isYoutube": false,
@@ -6122,12 +6122,12 @@
 		},
 		{
 			"id": "the_pitt",
-			"title": "",
+			"title": "The Pitt",
 			"titleLogoUrl": "https://image.tmdb.org/t/p/original/qtzfeORigY7voqsk78gVgvTec9B.png",
-			"coverUrl": "https://m.media-amazon.com/images/M/MV5BMThjMjYxM2YtM2IzZC00NDdmLThiNDYtNzEyNzA0YTRmYTk3XkEyXkFqcGc@._V1_.jpg",
+			"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/cartaz_temporada0.png",
 			"backdropUrl": "https://m.media-amazon.com/images/M/MV5BMjliOWU3MjMtYWM2Yy00OWFkLWEzZmMtYzM1MDAzZjAyOTRhXkEyXkFqcGc@._V1_.jpg",
 			"seasonsInfo": "2 Temporadas",
-			"description": "Acompanhe os dramas e desafios intensos enfrentados pelos profissionais de saúde.",
+			"description": "Um olhar realista, cru e realista sobre os desafios cotidianos dos profissionais de saúde da linha de frente em um movimentado pronto-socorro de Pittsburgh.",
 			"year": "2024",
 			"genre": "Drama",
 			"lastEpisodeInfo": "2ª Temporada",
@@ -6135,220 +6135,220 @@
 			"seasons": [
 				{
 					"number": 1,
-					"coverUrl": "https://image.tmdb.org/t/p/w300/ayWb4xVUahzP7xDlILfyoZTzB6B.jpg",
+					"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/cartaz_temporada1.png",
 					"episodes": [
 						{
 							"id": "the_pitt_s1_e1",
-							"title": "The Pitt S01E01",
+							"title": "Piloto: Na Linha de Frente",
 							"episodeNumber": 1,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/ayWb4xVUahzP7xDlILfyoZTzB6B.jpg",
-							"description": "Episódio 1 da 1ª temporada.",
+							"description": "Um plantão caótico começa no pronto-socorro quando uma enxurrada de pacientes críticos chega sem aviso prévio.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649394.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e2",
-							"title": "The Pitt S01E02",
+							"title": "Decisões de Segundo",
 							"episodeNumber": 2,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/6ArDi8ixkE3SZRBfn0PkLBRqdkO.jpg",
-							"description": "Episódio 2 da 1ª temporada.",
+							"description": "Médicos e residentes precisam lidar com conflitos de triagem enquanto os leitos se esgotam rapidamente.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649395.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e3",
-							"title": "The Pitt S01E03",
+							"title": "Triagem Crítica",
 							"episodeNumber": 3,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/oBACF8XZBn0yO8HcNoUEHXUIFIt.jpg",
-							"description": "Episódio 3 da 1ª temporada.",
+							"description": "Casos de trauma complexos exigem que a equipe trabalhe em perfeita sincronia sob imensa pressão.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649396.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e4",
-							"title": "The Pitt S01E04",
+							"title": "Carga Emocional",
 							"episodeNumber": 4,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/pF2vCpszIqVnBzeXOHCzrRHQhyO.jpg",
-							"description": "Episódio 4 da 1ª temporada.",
+							"description": "Histórias pessoais de pacientes tocam profundamente os profissionais, borrando a linha entre empatia e profissionalismo.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649397.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e5",
-							"title": "The Pitt S01E05",
+							"title": "Pressão no Corredor",
 							"episodeNumber": 5,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/yTZeG8q10PgHsaD65zhgMFIrDtc.jpg",
-							"description": "Episódio 5 da 1ª temporada.",
+							"description": "Desentendimentos internos na equipe ameaçam a segurança de um paciente em estado grave.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649398.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e6",
-							"title": "The Pitt S01E06",
+							"title": "Ponto de Ruptura",
 							"episodeNumber": 6,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/eQkpHLRtGAgVl1c0rVWBC8r2lgo.jpg",
-							"description": "Episódio 6 da 1ª temporada.",
+							"description": "Um acidente de grande proporção envia múltiplos feridos para o hospital, testando o limite dos recursos.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649399.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e7",
-							"title": "The Pitt S01E07",
+							"title": "Dilemas Éticos",
 							"episodeNumber": 7,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/nof5sLfwbTHnzt7PsgXtYc8qots.jpg",
-							"description": "Episódio 7 da 1ª temporada.",
+							"description": "A equipe enfrenta barreiras burocráticas e éticas ao tentar salvar uma vida contra todas as probabilidades.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649400.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e8",
-							"title": "The Pitt S01E08",
+							"title": "Revelações",
 							"episodeNumber": 8,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/9VR1E1q3IN7zoNmzZKvqAzxcpv6.jpg",
-							"description": "Episódio 8 da 1ª temporada.",
+							"description": "Um diagnóstico médico surpreendente altera o rumo do tratamento de um paciente querido pela equipe.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649401.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e9",
-							"title": "The Pitt S01E09",
+							"title": "Esgotamento",
 							"episodeNumber": 9,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/hgoLaQ9c4uJ1QY8X9cOBeiWKhPg.jpg",
-							"description": "Episódio 9 da 1ª temporada.",
+							"description": "A fadiga extrema cobra seu preço dos médicos e enfermeiros após horas contínuas de cirurgias e atendimentos.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649402.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e10",
-							"title": "The Pitt S01E10",
+							"title": "Segredos de Plantão",
 							"episodeNumber": 10,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/xH8XPQbB6MZabyvEj6yK6jiVQxT.jpg",
-							"description": "Episódio 10 da 1ª temporada.",
+							"description": "Questões pessoais e profissionais colidem quando segredos do passado vêm à tona no hospital.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649403.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e11",
-							"title": "The Pitt S01E11",
+							"title": "O Batismo de Fogo",
 							"episodeNumber": 11,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/sjJBIya3Hn7o9Goatd3TxiOLQiq.jpg",
-							"description": "Episódio 11 da 1ª temporada.",
+							"description": "Novos residentes são jogados no fogo cruzado de emergências simultâneas.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649404.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e12",
-							"title": "The Pitt S01E12",
+							"title": "Falha no Sistema",
 							"episodeNumber": 12,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/o4RHUNjjVTai7XbJqnF8aZ6QvRB.jpg",
-							"description": "Episódio 12 da 1ª temporada.",
+							"description": "Uma pane nos equipamentos do hospital força a equipe a improvisar soluções drásticas para manter os pacientes vivos.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649405.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e13",
-							"title": "The Pitt S01E13",
+							"title": "Trabalho em Equipe",
 							"episodeNumber": 13,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/xJF2Mqqj50G1uke9f5bOVAJDmer.jpg",
-							"description": "Episódio 13 da 1ª temporada.",
+							"description": "Médicos de diferentes especialidades se unem para decifrar um caso médico altamente complexo.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649406.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e14",
-							"title": "The Pitt S01E14",
+							"title": "À Beira do Abismo",
 							"episodeNumber": 14,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/rtqwpIO26nLKR2QHKJqzs5l2PVz.jpg",
-							"description": "Episódio 14 da 1ª temporada.",
+							"description": "A tensão atinge o ápice na reta final da temporada com decisões que definirão carreiras.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649407.mp4"
 						},
 						{
 							"id": "the_pitt_s1_e15",
-							"title": "The Pitt S01E15",
+							"title": "O Fim do Plantão",
 							"episodeNumber": 15,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/bmkXebhqV00lfS5DiXtBHnqbQKm.jpg",
-							"description": "Episódio 15 da 1ª temporada.",
+							"description": "Encerramento emocionante do plantão com consequências duradouras para todos os envolvidos.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649408.mp4"
 						}
 					]
 				},
 				{
 					"number": 2,
-					"coverUrl": "https://image.tmdb.org/t/p/w300/sQTZIZGSXcI5TAbgJfhez9zyNAq.jpg",
+					"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/cartaz_temporada2.png",
 					"episodes": [
 						{
 							"id": "the_pitt_s2_e5",
-							"title": "The Pitt S02E05",
+							"title": "Novos Desafios",
 							"episodeNumber": 5,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/wLPM0ZsFzfDh2hg7mj7fhtUobax.jpg",
-							"description": "Episódio 5 da 2ª temporada.",
+							"description": "Novos rostos e protocolos mais rígidos entram em vigor no pronto-socorro.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649410.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e6",
-							"title": "The Pitt S02E06",
+							"title": "Zona de Guerra",
 							"episodeNumber": 6,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/i9VGMMhl3N6kAo8GqyE4kJoz1gt.jpg",
-							"description": "Episódio 6 da 2ª temporada.",
+							"description": "Um fluxo intenso de pacientes de trauma exige respostas rápidas e sangue frio da equipe.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649414.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e7",
-							"title": "The Pitt S02E07",
+							"title": "Conflito de Interesses",
 							"episodeNumber": 7,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/1ZSb0UkpCTj6j6WRFvyBS1ZgNFr.jpg",
-							"description": "Episódio 7 da 2ª temporada.",
+							"description": "A pressão da diretoria administrativa do hospital gera atritos diretos com as urgências médicas.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649415.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e8",
-							"title": "The Pitt S02E08",
+							"title": "Enigma Clínico",
 							"episodeNumber": 8,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/ucJUgXOj6MZFaA1SLCbm2NG5ieR.jpg",
-							"description": "Episódio 8 da 2ª temporada.",
+							"description": "Um caso médico misterioso desafia o conhecimento dos melhores especialistas da instituição.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649416.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e9",
-							"title": "The Pitt S02E09",
+							"title": "Provas de Fidelidade",
 							"episodeNumber": 9,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/wSIk71oQQcWm0iRI7cx8WT3fCI0.jpg",
-							"description": "Episódio 9 da 2ª temporada.",
+							"description": "Laços de amizade e confiança entre os profissionais são colocados à prova sob forte tensão.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649417.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e10",
-							"title": "The Pitt S02E10",
+							"title": "Linha Tênue",
 							"episodeNumber": 10,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/oBucYNits0Gfcj7woacTXAEwJFq.jpg",
-							"description": "Episódio 10 da 2ª temporada.",
+							"description": "Decisões difíceis sobre a vida de pacientes colocam a moral da equipe no limite.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649418.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e11",
-							"title": "The Pitt S02E11",
+							"title": "Noite Violenta",
 							"episodeNumber": 11,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/8mcAB06OxqbOabiDWGXQ8sqJnxn.jpg",
-							"description": "Episódio 11 da 2ª temporada.",
+							"description": "Uma onda de violência na cidade resulta em uma madrugada extremamente corrida no pronto-socorro.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649419.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e12",
-							"title": "The Pitt S02E12",
+							"title": "Vazamentos",
 							"episodeNumber": 12,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/1OPE9Cx6ZX2bAYBkuX6m7xz7JOv.jpg",
-							"description": "Episódio 12 da 2ª temporada.",
+							"description": "Informações confidenciais vazam para fora do hospital, gerando instabilidade interna.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649420.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e13",
-							"title": "The Pitt S02E13",
+							"title": "Procedimento de Risco",
 							"episodeNumber": 13,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/rfabON5bw4tlS5w2wZFzC80GrSd.jpg",
-							"description": "Episódio 13 da 2ª temporada.",
+							"description": "Um procedimento cirúrgico altamente arriscado traz resultados imprevisíveis e dramáticos.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649421.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e14",
-							"title": "The Pitt S02E14",
+							"title": "O Limite da Resistência",
 							"episodeNumber": 14,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/9ckc3UUzcRYRLuMeWJL7Ra1Mm8x.jpg",
-							"description": "Episódio 14 da 2ª temporada.",
+							"description": "As tensões explodem no ambiente de trabalho com reviravoltas marcantes na vida dos médicos.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649422.mp4"
 						},
 						{
 							"id": "the_pitt_s2_e15",
-							"title": "The Pitt S02E15",
+							"title": "Grand Finale",
 							"episodeNumber": 15,
 							"thumbUrl": "http://image.tmdb.org/t/p/w300/sQTZIZGSXcI5TAbgJfhez9zyNAq.jpg",
-							"description": "Episódio 15 da 2ª temporada.",
+							"description": "O desfecho eletrizante da temporada sela destinos e redefinições importantes para o futuro da equipe.",
 							"streamUrl": "http://64.31.23.207:80/series/96795792/50165825/5649423.mp4"
 						}
 					]
@@ -10803,800 +10803,209 @@
 		{
 			"id": "o_sucessor",
 			"title": "O Sucessor",
-			"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-			"backdropUrl": "https://image.tmdb.org/t/p/w1280_and_h720_bestv2/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
+			"titleLogoUrl": "https://image.tmdb.org/t/p/original/uJuOFFT7qV6N3byajcDdc1whA2o.png",
+			"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/Temporadas.png",
+			"backdropUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/vivir-sin-permiso.jpg",
 			"seasonsInfo": "2 Temporadas",
-			"description": "Disputas de poder, alianças estratégicas e segredos revelados na corrida pela sucessão.",
-			"year": "2024",
+			"description": "Logan Roy e seus quatro filhos controlam a Waystar RoyCo, um dos maiores conglomerados de mídia e entretenimento do mundo. A série acompanha a luta pelo poder da família quando o patriarca começa a se afastar da empresa.",
+			"year": "2018",
 			"genre": "Drama",
 			"lastEpisodeInfo": "2ª Temporada",
 			"trailerYoutubeId": "",
 			"seasons": [
 				{
 					"number": 1,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
+					"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/Temporada-01.png",
 					"episodes": [
 						{
 							"id": "o_sucessor_s1_e1",
-							"title": "O Sucessor S01E01",
+							"title": "Celebration",
 							"episodeNumber": 1,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 1 da 1ª temporada.",
+							"description": "No aniversário de 80 anos de Logan Roy, divergências familiares e de negócios vêm à tona, enquanto Kendall aguarda para assumir o controle da empresa.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216626.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e2",
-							"title": "O Sucessor S01E02",
+							"title": "Shit Show at the F**k Factory",
 							"episodeNumber": 2,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 2 da 1ª temporada.",
+							"description": "Enquanto Logan se recupera de um grave problema de saúde, a família se divide sobre quem deve liderar temporariamente o império.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216627.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e3",
-							"title": "O Sucessor S01E03",
+							"title": "Lifeboats",
 							"episodeNumber": 3,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 3 da 1ª temporada.",
+							"description": "Kendall tenta reestruturar a empresa para agradar aos credores, enquanto Tom busca um acordo pré-nupcial com Shiv.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216628.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e4",
-							"title": "O Sucessor S01E04",
+							"title": "Sad Sack Wasp Trap",
 							"episodeNumber": 4,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 4 da 1ª temporada.",
+							"description": "A família participa de um evento beneficente de gala onde alianças políticas e corporativas são colocadas à prova.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216629.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e5",
-							"title": "O Sucessor S01E05",
+							"title": "I Went to Market",
 							"episodeNumber": 5,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 5 da 1ª temporada.",
+							"description": "Kendall articula um plano ousado para destituir o pai do comando, contando com o apoio de membros descontentes do conselho.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216630.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e6",
-							"title": "O Sucessor S01E06",
+							"title": "Which Side Are You On?",
 							"episodeNumber": 6,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 6 da 1ª temporada.",
+							"description": "O dia da votação de desconfiança contra Logan chega, e os irmãos precisam decidir publicamente de que lado estão.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216631.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e7",
-							"title": "O Sucessor S01E07",
+							"title": "Austerlitz",
 							"episodeNumber": 7,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 7 da 1ª temporada.",
+							"description": "Logan tenta melhorar sua imagem pública reunindo a família disfuncional em uma terapia de grupo em sua propriedade rural.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216632.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e8",
-							"title": "O Sucessor S01E08",
+							"title": "Prague",
 							"episodeNumber": 8,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 8 da 1ª temporada.",
+							"description": "A despedida de solteiro de Tom se transforma em um evento caótico enquanto Kendall planeja seu próximo golpe.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216633.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e9",
-							"title": "O Sucessor S01E09",
+							"title": "Safe Room",
 							"episodeNumber": 9,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 9 da 1ª temporada.",
+							"description": "Uma ameaça de segurança na redação da ATN obriga executivos e funcionários a se abrigarem em uma sala de pânico.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216634.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e10",
-							"title": "O Sucessor S01E10",
+							"title": "Nobody Is Ever Missing",
 							"episodeNumber": 10,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 10 da 1ª temporada.",
+							"description": "Durante o casamento de Shiv e Tom na Inglaterra, um trágico incidente sela o destino de Kendall em relação ao pai.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216635.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e11",
-							"title": "O Sucessor S01E11",
+							"title": "Special Episode 11",
 							"episodeNumber": 11,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 11 da 1ª temporada.",
+							"description": "Consequências e rescaldos das alianças rompidas após os eventos do casamento na Europa.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216636.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e12",
-							"title": "O Sucessor S01E12",
+							"title": "Special Episode 12",
 							"episodeNumber": 12,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 12 da 1ª temporada.",
+							"description": "Novas ameaças corporativas forçam Logan a reconsiderar sua estratégia de defesa corporativa.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216637.mp4"
 						},
 						{
 							"id": "o_sucessor_s1_e13",
-							"title": "O Sucessor S01E13",
+							"title": "Special Episode 13",
 							"episodeNumber": 13,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 13 da 1ª temporada.",
+							"description": "Fechamento dos acordos financeiros e disputas internas na reta final da primeira fase da holding.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216638.mp4"
 						}
 					]
 				},
 				{
 					"number": 2,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
+					"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/Temporada-02.png",
 					"episodes": [
 						{
 							"id": "o_sucessor_s2_e1",
-							"title": "O Sucessor S02E01",
+							"title": "The Summer Palace",
 							"episodeNumber": 1,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 1 da 2ª temporada.",
+							"description": "Logan convoca a família para sua casa de campo para avaliar uma oferta de aquisição hostil liderada por Sandy Furness.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216639.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e2",
-							"title": "O Sucessor S02E02",
+							"title": "Vaulter",
 							"episodeNumber": 2,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 2 da 2ª temporada.",
+							"description": "Logan envia Kendall para avaliar a operação do site de mídia digital Vaulter, resultando em decisões drásticas.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216640.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e3",
-							"title": "O Sucessor S02E03",
+							"title": "Hunting",
 							"episodeNumber": 3,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 3 da 2ª temporada.",
+							"description": "A família viaja para um retiro de caça na Hungria, onde Logan testa a lealdade de seus executivos mais próximos.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216641.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e4",
-							"title": "O Sucessor S02E04",
+							"title": "Safe Room",
 							"episodeNumber": 4,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 4 da 2ª temporada.",
+							"description": "Shiv considera assumir um papel de liderança na empresa após uma oferta surpreendente de seu pai.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216642.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e5",
-							"title": "O Sucessor S02E05",
+							"title": "Tern Haven",
 							"episodeNumber": 5,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 5 da 2ª temporada.",
+							"description": "Os Roys viajam para a mansão de uma dinastia rival de mídia para tentar fechar uma trégua e uma aliança estratégica.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216643.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e6",
-							"title": "O Sucessor S02E06",
+							"title": "Argestes",
 							"episodeNumber": 6,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 6 da 2ª temporada.",
+							"description": "Um painel de investimentos em um retiro de elite expõe escândalos passados e desestabiliza os negócios da família.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216644.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e7",
-							"title": "O Sucessor S02E07",
+							"title": "Return",
 							"episodeNumber": 7,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 7 da 2ª temporada.",
+							"description": "Logan visita sua cidade natal na Escócia para homenagens, trazendo velhos traumas e ressentimentos à tona.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216645.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e8",
-							"title": "O Sucessor S02E08",
+							"title": "Dundee",
 							"episodeNumber": 8,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 8 da 2ª temporada.",
+							"description": "A celebração de 50 anos de carreira de Logan em Dundee é marcada por discursos tensos e revelações corporativas.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216646.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e9",
-							"title": "O Sucessor S02E09",
+							"title": "DC",
 							"episodeNumber": 9,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 9 da 2ª temporada.",
+							"description": "Audiências no Congresso americano investigam os escândalos de assédio e acobertamento na divisão de cruzeiros da empresa.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216647.mp4"
 						},
 						{
 							"id": "o_sucessor_s2_e10",
-							"title": "O Sucessor S02E10",
+							"title": "This Is Not for Tears",
 							"episodeNumber": 10,
 							"thumbUrl": "https://image.tmdb.org/t/p/w342/3rXXJuuBZeeoGira74z1dWJvsU3.jpg",
-							"description": "Episódio 10 da 2ª temporada.",
+							"description": "Em um iate no Mediterrâneo, Logan precisa sacrificar um membro da família para assumir a culpa pelos escândalos perante o conselho.",
 							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216648.mp4"
-						}
-					]
-				}
-			]
-		},
-		{
-			"id": "o_segredo_do_rancho_skinwalker",
-			"title": "O Segredo do Rancho Skinwalker",
-			"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-			"backdropUrl": "https://image.tmdb.org/t/p/w1280_and_h720_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-			"seasonsInfo": "5 Temporadas",
-			"description": "Uma equipe de cientistas e especialistas investiga os fenômenos paranormais, ufológicos e anomalias inexplicáveis no lendário Rancho Skinwalker.",
-			"year": "2020",
-			"genre": "Drama",
-			"lastEpisodeInfo": "5ª Temporada",
-			"trailerYoutubeId": "",
-			"seasons": [
-				{
-					"number": 1,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-					"episodes": [
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e1",
-							"title": "O Segredo do Rancho Skinwalker S01E01",
-							"episodeNumber": 1,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 1 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216556.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e2",
-							"title": "O Segredo do Rancho Skinwalker S01E02",
-							"episodeNumber": 2,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 2 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216557.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e3",
-							"title": "O Segredo do Rancho Skinwalker S01E03",
-							"episodeNumber": 3,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 3 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216558.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e4",
-							"title": "O Segredo do Rancho Skinwalker S01E04",
-							"episodeNumber": 4,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 4 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216559.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e5",
-							"title": "O Segredo do Rancho Skinwalker S01E05",
-							"episodeNumber": 5,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 5 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216560.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e6",
-							"title": "O Segredo do Rancho Skinwalker S01E06",
-							"episodeNumber": 6,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 6 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216561.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e7",
-							"title": "O Segredo do Rancho Skinwalker S01E07",
-							"episodeNumber": 7,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 7 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216562.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s1_e8",
-							"title": "O Segredo do Rancho Skinwalker S01E08",
-							"episodeNumber": 8,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 8 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216563.mp4"
-						}
-					]
-				},
-				{
-					"number": 2,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-					"episodes": [
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e1",
-							"title": "O Segredo do Rancho Skinwalker S02E01",
-							"episodeNumber": 1,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 1 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216564.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e2",
-							"title": "O Segredo do Rancho Skinwalker S02E02",
-							"episodeNumber": 2,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 2 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216565.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e3",
-							"title": "O Segredo do Rancho Skinwalker S02E03",
-							"episodeNumber": 3,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 3 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216566.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e4",
-							"title": "O Segredo do Rancho Skinwalker S02E04",
-							"episodeNumber": 4,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 4 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216567.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e5",
-							"title": "O Segredo do Rancho Skinwalker S02E05",
-							"episodeNumber": 5,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 5 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216568.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e6",
-							"title": "O Segredo do Rancho Skinwalker S02E06",
-							"episodeNumber": 6,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 6 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216569.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e7",
-							"title": "O Segredo do Rancho Skinwalker S02E07",
-							"episodeNumber": 7,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 7 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216570.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e8",
-							"title": "O Segredo do Rancho Skinwalker S02E08",
-							"episodeNumber": 8,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 8 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216571.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e9",
-							"title": "O Segredo do Rancho Skinwalker S02E09",
-							"episodeNumber": 9,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 9 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216572.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s2_e10",
-							"title": "O Segredo do Rancho Skinwalker S02E10",
-							"episodeNumber": 10,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 10 da 2ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216573.mp4"
-						}
-					]
-				},
-				{
-					"number": 3,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-					"episodes": [
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e1",
-							"title": "O Segredo do Rancho Skinwalker S03E01",
-							"episodeNumber": 1,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 1 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216574.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e2",
-							"title": "O Segredo do Rancho Skinwalker S03E02",
-							"episodeNumber": 2,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 2 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216575.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e3",
-							"title": "O Segredo do Rancho Skinwalker S03E03",
-							"episodeNumber": 3,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 3 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216576.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e4",
-							"title": "O Segredo do Rancho Skinwalker S03E04",
-							"episodeNumber": 4,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 4 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216577.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e5",
-							"title": "O Segredo do Rancho Skinwalker S03E05",
-							"episodeNumber": 5,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 5 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216578.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e6",
-							"title": "O Segredo do Rancho Skinwalker S03E06",
-							"episodeNumber": 6,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 6 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216579.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e7",
-							"title": "O Segredo do Rancho Skinwalker S03E07",
-							"episodeNumber": 7,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 7 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216580.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e8",
-							"title": "O Segredo do Rancho Skinwalker S03E08",
-							"episodeNumber": 8,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 8 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216581.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e9",
-							"title": "O Segredo do Rancho Skinwalker S03E09",
-							"episodeNumber": 9,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 9 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216582.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e10",
-							"title": "O Segredo do Rancho Skinwalker S03E10",
-							"episodeNumber": 10,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 10 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216583.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s3_e11",
-							"title": "O Segredo do Rancho Skinwalker S03E11",
-							"episodeNumber": 11,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 11 da 3ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216584.mp4"
-						}
-					]
-				},
-				{
-					"number": 4,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-					"episodes": [
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e1",
-							"title": "O Segredo do Rancho Skinwalker S04E01",
-							"episodeNumber": 1,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 1 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216585.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e2",
-							"title": "O Segredo do Rancho Skinwalker S04E02",
-							"episodeNumber": 2,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 2 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216586.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e3",
-							"title": "O Segredo do Rancho Skinwalker S04E03",
-							"episodeNumber": 3,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 3 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216587.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e4",
-							"title": "O Segredo do Rancho Skinwalker S04E04",
-							"episodeNumber": 4,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 4 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216588.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e5",
-							"title": "O Segredo do Rancho Skinwalker S04E05",
-							"episodeNumber": 5,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 5 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216589.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e6",
-							"title": "O Segredo do Rancho Skinwalker S04E06",
-							"episodeNumber": 6,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 6 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216590.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e7",
-							"title": "O Segredo do Rancho Skinwalker S04E07",
-							"episodeNumber": 7,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 7 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216591.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e8",
-							"title": "O Segredo do Rancho Skinwalker S04E08",
-							"episodeNumber": 8,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 8 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216592.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e9",
-							"title": "O Segredo do Rancho Skinwalker S04E09",
-							"episodeNumber": 9,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 9 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216593.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e10",
-							"title": "O Segredo do Rancho Skinwalker S04E10",
-							"episodeNumber": 10,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 10 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216594.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e11",
-							"title": "O Segredo do Rancho Skinwalker S04E11",
-							"episodeNumber": 11,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 11 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216595.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e12",
-							"title": "O Segredo do Rancho Skinwalker S04E12",
-							"episodeNumber": 12,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 12 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216596.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e13",
-							"title": "O Segredo do Rancho Skinwalker S04E13",
-							"episodeNumber": 13,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 13 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216597.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e14",
-							"title": "O Segredo do Rancho Skinwalker S04E14",
-							"episodeNumber": 14,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 14 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216598.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s4_e15",
-							"title": "O Segredo do Rancho Skinwalker S04E15",
-							"episodeNumber": 15,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 15 da 4ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216599.mp4"
-						}
-					]
-				},
-				{
-					"number": 5,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-					"episodes": [
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e1",
-							"title": "O Segredo do Rancho Skinwalker S05E01",
-							"episodeNumber": 1,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 1 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216600.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e2",
-							"title": "O Segredo do Rancho Skinwalker S05E02",
-							"episodeNumber": 2,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 2 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216601.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e3",
-							"title": "O Segredo do Rancho Skinwalker S05E03",
-							"episodeNumber": 3,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 3 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216602.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e4",
-							"title": "O Segredo do Rancho Skinwalker S05E04",
-							"episodeNumber": 4,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 4 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216603.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e5",
-							"title": "O Segredo do Rancho Skinwalker S05E05",
-							"episodeNumber": 5,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 5 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216604.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e6",
-							"title": "O Segredo do Rancho Skinwalker S05E06",
-							"episodeNumber": 6,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 6 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216605.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e7",
-							"title": "O Segredo do Rancho Skinwalker S05E07",
-							"episodeNumber": 7,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 7 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216606.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e8",
-							"title": "O Segredo do Rancho Skinwalker S05E08",
-							"episodeNumber": 8,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 8 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216607.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e9",
-							"title": "O Segredo do Rancho Skinwalker S05E09",
-							"episodeNumber": 9,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 9 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216608.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e10",
-							"title": "O Segredo do Rancho Skinwalker S05E10",
-							"episodeNumber": 10,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 10 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216609.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e11",
-							"title": "O Segredo do Rancho Skinwalker S05E11",
-							"episodeNumber": 11,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 11 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216610.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e12",
-							"title": "O Segredo do Rancho Skinwalker S05E12",
-							"episodeNumber": 12,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 12 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216611.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e13",
-							"title": "O Segredo do Rancho Skinwalker S05E13",
-							"episodeNumber": 13,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 13 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216612.mp4"
-						},
-						{
-							"id": "o_segredo_do_rancho_skinwalker_s5_e14",
-							"title": "O Segredo do Rancho Skinwalker S05E14",
-							"episodeNumber": 14,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
-							"description": "Episódio 14 da 5ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216613.mp4"
-						}
-					]
-				}
-			]
-		},
-		{
-			"id": "o_negociador",
-			"title": "O Negociador",
-			"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-			"backdropUrl": "https://image.tmdb.org/t/p/w1280_and_h720_bestv2/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-			"seasonsInfo": "1 Temporada",
-			"description": "Um capitão perito em negociações lida com situações extremas de reféns enquanto enfrenta traumas do passado.",
-			"year": "2023",
-			"genre": "Drama",
-			"lastEpisodeInfo": "1ª Temporada",
-			"trailerYoutubeId": "",
-			"seasons": [
-				{
-					"number": 1,
-					"coverUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-					"episodes": [
-						{
-							"id": "o_negociador_s1_e1",
-							"title": "O Negociador S01E01",
-							"episodeNumber": 1,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 1 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216516.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e2",
-							"title": "O Negociador S01E02",
-							"episodeNumber": 2,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 2 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216517.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e3",
-							"title": "O Negociador S01E03",
-							"episodeNumber": 3,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 3 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216518.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e4",
-							"title": "O Negociador S01E04",
-							"episodeNumber": 4,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 4 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216519.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e5",
-							"title": "O Negociador S01E05",
-							"episodeNumber": 5,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 5 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216520.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e6",
-							"title": "O Negociador S01E06",
-							"episodeNumber": 6,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 6 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216521.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e7",
-							"title": "O Negociador S01E07",
-							"episodeNumber": 7,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 7 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216522.mp4"
-						},
-						{
-							"id": "o_negociador_s1_e8",
-							"title": "O Negociador S01E08",
-							"episodeNumber": 8,
-							"thumbUrl": "https://image.tmdb.org/t/p/w342/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg",
-							"description": "Episódio 8 da 1ª temporada.",
-							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216523.mp4"
 						}
 					]
 				}
