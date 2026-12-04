@@ -3379,6 +3379,138 @@
 	],
 	"series": [
 		{
+			"id": "mr_bean_s1",
+			"title": "Mr. Bean",
+			"titleLogoUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/bean_logo.png",
+			"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/cartaz_bean.jpg",
+			"backdropUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/beakgrand_bean.jpg",
+			"seasonsInfo": "1 Temporada",
+			"description": "As desventuras hilárias e atrapalhadas de Mr. Bean, um homem excêntrico e infantil que tenta resolver problemas cotidianos do dia a dia usando métodos frequentemente absurdos e criativos.",
+			"year": "1990",
+			"genre": "Comédia",
+			"lastEpisodeInfo": "Temporada 1 - Episódio 14",
+			"seasons": [
+				{
+					"number": 1,
+					"coverUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/cartaz_bean.jpg",
+					"episodes": [
+						{
+							"id": "14041",
+							"title": "Mr. Bean",
+							"episodeNumber": 1,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean faz uma prova de matemática usando truques absurdos para colar, tenta trocar de roupa na praia sem que um desconhecido o veja e luta para ficar acordado durante um sermão na igreja.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14041.mp4"
+						},
+						{
+							"id": "14042",
+							"title": "O Retorno de Mr. Bean",
+							"episodeNumber": 2,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean causa confusão em uma loja de departamentos ao testar produtos, tenta esconder um bife tártaro intragável em um restaurante chique e acaba acidentando a Rainha Elizabeth II.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14042.mp4"
+						},
+						{
+							"id": "14043",
+							"title": "A Maldição de Mr. Bean",
+							"episodeNumber": 3,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean tenta pular do trampolim mais alto de uma piscina pública, improvisa um sanduíche bizarro em um banco de praça e leva sua namorada para assistir a um filme de terror.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14043.mp4"
+						},
+						{
+							"id": "14044",
+							"title": "Mr. Bean Vai à Cidade",
+							"episodeNumber": 4,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean compra uma televisão portátil que só funciona quando ele está longe dela, persegue um ladrão que roubou sua câmera fotográfica e causa caos em um show de mágica.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14044.mp4"
+						},
+						{
+							"id": "14046",
+							"title": "O Problema com Mr. Bean",
+							"episodeNumber": 5,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Atrasado para uma consulta no dentista, Mr. Bean se veste e escova os dentes enquanto dirige seu Mini, assume o controle da cadeira odontológica e depois arruína o piquenique de um casal.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14046.mp4"
+						},
+						{
+							"id": "14047",
+							"title": "Mr. Bean Cavalga Novamente",
+							"episodeNumber": 6,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean usa métodos extremos para reanimar um homem que teve um ataque cardíaco no ponto de ônibus, atormenta um passageiro de trem enquanto tenta ler e passa por apuros em um voo.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14047.mp4"
+						},
+						{
+							"id": "14048",
+							"title": "Feliz Natal, Mr. Bean",
+							"episodeNumber": 7,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean rege uma banda nas compras de Natal, redecora um presépio com bonecos inusitados e acaba ficando com a cabeça presa dentro de um peru gigante enquanto prepara a ceia.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14048.mp4"
+						},
+						{
+							"id": "14049",
+							"title": "Mr. Bean no Quarto 426",
+							"episodeNumber": 8,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Em férias em um hotel à beira-mar, Mr. Bean compete com o hóspede do quarto ao lado, come ostras estragadas no buffet e acaba trancado completamente nu no corredor do hotel.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14049.mp4"
+						},
+						{
+							"id": "14051",
+							"title": "Cuide do Bebê, Mr. Bean",
+							"episodeNumber": 9,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean acaba acidentalmente responsável por um bebê em um parque de diversões e precisa improvisar maneiras absurdas de entretê-lo e trocar suas fraldas nos brinquedos.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14051.mp4"
+						},
+						{
+							"id": "14052",
+							"title": "Faça Você Mesmo, Mr. Bean",
+							"episodeNumber": 10,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Após uma festa de Réveillon entediante em seu apartamento, Mr. Bean compra móveis novos, dirige seu carro sentado em uma poltrona no teto e pinta sua sala usando fogos de artifício.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14052.mp4"
+						},
+						{
+							"id": "14053",
+							"title": "De Volta às Aulas, Mr. Bean",
+							"episodeNumber": 11,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Em uma visita a uma escola durante o dia de portas abertas, Mr. Bean causa explosões na aula de química, faz bagunça na aula de artes e tem seu Mini esmagado por um tanque de guerra.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14053.mp4"
+						},
+						{
+							"id": "14055",
+							"title": "Tee Off, Mr. Bean",
+							"episodeNumber": 12,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Na lavanderia, Mr. Bean troca sua calça pela saia de uma mulher por engano; depois, joga uma partida interminável de minigolfe após se recusar a tocar na bola com as mãos.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14055.mp4"
+						},
+						{
+							"id": "14056",
+							"title": "Boa Noite, Mr. Bean",
+							"episodeNumber": 13,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean fura a fila na sala de emergência de um hospital com a mão presa em uma chaleira, irrita um guarda da Guarda Real e tenta curar sua insônia contando ovelhas com uma calculadora.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14056.mp4"
+						},
+						{
+							"id": "14057",
+							"title": "Cabelo por Mr. Bean de Londres",
+							"episodeNumber": 14,
+							"thumbUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+							"description": "Mr. Bean assume o lugar de um cabeleireiro e arruína o corte de vários clientes, trapaceia em uma quermesse e perde sua passagem de trem escondida dentro da mala de um desconhecido.",
+							"streamUrl": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14057.mp4"
+						}
+					]
+				}
+			]
+		},
+		{
 			"id": "yellowstone",
 			"title": "Yellowstone",
 			"titleLogoUrl": "https://raw.githubusercontent.com/miner-facture/woody/refs/heads/main/yellowstone-logo.png",
