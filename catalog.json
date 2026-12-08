@@ -2205,6 +2205,20 @@
 	],
 	"movies": [
 		{
+		
+    "id": "239",
+    "title": "Estrelas Além do Tempo",
+    "titleLogoUrl": "",
+    "year": "2016",
+    "genre": "Drama",
+    "coverUrl": "http://m3u.win/images/filmes/estrelas-alem-do-tempo.jpg",
+    "backdropUrl": "",
+    "description": "Durante a corrida espacial entre os Estados Unidos e a União Soviética, três brilhantes matemáticas afro-americanas, Katherine Johnson, Dorothy Vaughan e Mary Jackson, enfrentam o preconceito racial e a desigualdade de gênero enquanto desempenham um papel fundamental nas missões espaciais da NASA. Baseado em uma história real de coragem, determinação e superação.",
+    "streamUrl": "http://server1.s3rv3r.club:25461/movie/GNOl5wd4jd/fv19nHiwPr/239.mp4"
+},
+
+{
+			
 			"id": "5940",
 			"title": "O Protetor",
 			"titleLogoUrl": "https://raw.githubusercontent.com/miner-facture/logos-imagens/refs/heads/main/o-protetor-11.png",
