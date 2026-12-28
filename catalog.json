@@ -2,25 +2,6 @@
 	"epgUrl": "https://iptv-epg.org/files/epg-br.xml",
 	"liveChannels": [
 		{
-	"id": "canal_17574",
-	"name": "Canal 17574",
-	"category": "Ao Vivo",
-	"logoUrl": "",
-	"streamUrl": "http://dorencdn.online:80/live/43663121/43491296/17574.ts",
-	"currentProgram": "",
-	"nextProgram": "",
-	"description": "",
-	"headers": {
-		"User-Agent": "Mozilla/5.0"
-	},
-	"isProtected": false,
-	"isYoutube": false,
-	"epgId": "",
-	"tvgId": "",
-	"channelNumber": "",
-	"backdropUrl": ""
-},
-{
 			"id": "Travelxp.us",
 			"name": "Travelxp",
 			"category": "Viagem",
